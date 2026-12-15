@@ -71,6 +71,8 @@ export default function Footer() {
           <a href={`https://github.com/${REPO}`} target="_blank" rel="noreferrer">Source</a>
           <a href={`https://github.com/${REPO}/releases`} target="_blank" rel="noreferrer">Releases</a>
           <a href={`https://github.com/${REPO}/blob/main/LICENSE`} target="_blank" rel="noreferrer">License</a>
+          <a href={withBase('/privacy/')}>Privacy</a>
+          <a href={withBase('/support/')}>Support</a>
         </p>
         <BuyMeACoffee />
       </div>
